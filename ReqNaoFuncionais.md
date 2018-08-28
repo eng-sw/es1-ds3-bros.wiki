@@ -21,7 +21,7 @@ Data|Versão|Descrição|Autor
 
 ## Suportabilidade
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
-* RNF00X. Descrição do requisito X.
+* O Site é funcional na Versão 68.0.3440.106 (Versão oficial) 64 bits do Google Chrome
 
 ## Interfaces com Usuário
 <sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
