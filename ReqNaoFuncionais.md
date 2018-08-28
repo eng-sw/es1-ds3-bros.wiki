@@ -18,7 +18,7 @@ Data|Versão|Descrição|Autor
 
 ## Performance  
 <sub> _Defina aqui questões de performance como o tempo de resposta, vazão de informação, capacidade e tempos para iniciação e finalização do sistema._ </sub>  
-* RNF00X. Descrição do requisito X.
+* O tempo de resposta entre as paginas, não pode ser maior que 4 segundos
 
 ## Suportabilidade
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
