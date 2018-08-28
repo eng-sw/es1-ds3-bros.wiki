@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
 * A barra de pesquisa, aparecera em todas as paginas.
 * As paginas grandes terão um botão em sua parte inferior, que ao clicar o mandará para a parte superior da pagina.
+* O site será responsivo, para diferentes tamanhos de tela.
 
 ## Confiabilidade
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
