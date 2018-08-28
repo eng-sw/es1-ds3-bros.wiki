@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 
 ## Confiabilidade
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
-* RNF003. Descrição do requisito 3.
+* O site ficará online 24 horas por dia, durante o ano inteiro
 * RNF004. Descrição do requisito 4.
 
 ## Performance  
