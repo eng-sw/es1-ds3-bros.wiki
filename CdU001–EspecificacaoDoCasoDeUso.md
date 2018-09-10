@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-![diagrama de casos de uso](https://uploaddeimagens.com.br/imagens/capturar-png-312eb78d-2c75-413d-86c8-abfc61ad2ab0)
+![diagrama de casos de uso](https://uploaddeimagens.com.br/images/001/605/945/original/Capturar.PNG?1536622126)
 **Resumo**: resumo do caso de uso.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
