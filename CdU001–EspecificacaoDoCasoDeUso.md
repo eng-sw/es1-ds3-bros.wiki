@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
+<img src="https://uploaddeimagens.com.br/imagens/capturar-png-312eb78d-2c75-413d-86c8-abfc61ad2ab0"/>
 
 **Resumo**: resumo do caso de uso.  
 **Tipo**: Concreto / Abstrato  
