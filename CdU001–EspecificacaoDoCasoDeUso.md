@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 |1.0||
 
 ![diagrama de casos de uso](https://uploaddeimagens.com.br/images/001/605/945/original/Capturar.PNG?1536622126)
-**Nome**: Comentar Postagem.
+**Nome**: Comentar Postagem.<br>
 **Resumo**: esse caso de uso permite que o usuário comente uma postagem que ele esteja visualizando, apos comentar uma notificação por e-mail sera mandado ao dono da postagem.  
 **Tipo**: Concreto.  
 **Atores**:  
