@@ -7,39 +7,37 @@ Data|Versão|Descrição|Autor
 |1.0||
 
 ![diagrama de casos de uso](https://uploaddeimagens.com.br/images/001/605/945/original/Capturar.PNG?1536622126)
-**Resumo**: resumo do caso de uso.  
-**Tipo**: Concreto / Abstrato  
+**Nome**: Comentar Postagem
+**Resumo**: esse caso de uso permite que o usuário comente uma postagem que ele esteja visualizando, apos comentar uma notificação por e-mail sera mandado ao dono da postagem   
+**Tipo**: Concreto  
 **Atores**:  
- - *Primário*: Definir o ator primário  
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Primário*: usuário e administrador  
+ - *Secundário*: Não possui ator secundário
 
 ## Fluxo Principal de Eventos:
-P1. O ator solicita alguma coisa.  
-P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator escolhe a opção de consulta. ([A1](#a1))   
-P4. ...
+P1. O ator entra no site e faz o login 
+P2. O sistema verifica se o login é valido
+P3. O ator pesquisa alguma publicação   
+P4. O sistema verifica se a publicação é existente e mostra uma tela com a publicação e os comentários 
+P5. O ator faz um comentário
+P6. O sistema envia automaticamente um e-mail para o dono da publicação 
 
 ## Fluxos Alternativos:  
 
-<a name="a1"/>    
-
-### A1 Título do Fluxo  
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.  
-A1.3. Passo do fluxo alternativo.  
-
-<a name="a2"/>
-
-### A2. Título do fluxo.
-A2.1. Passo do fluxo alternativo.  
-A2.2. Passo do fluxo alternativo.  
-A2.3. Passo do fluxo alternativo.  
+ Não possui fluxo alternativo
 
 ## Fluxos de Exceção:  
 
 <a name="e1"/>
 
-### E1. Título do fluxo.  
-E1.1. Passo do fluxo.  
-E1.2. Passo do fluxo.  
-E1.3. Passo do fluxo.  
+### E1. Usuário inexistente   
+E1.1. Caso o login não exista   
+E1.2. O sistema o retorna para a tela de login 
+
+### E2. Publicação inexistente   
+E2.1. Caso a publicação não exista   
+E2.2. O sistema o retorna para a tela de pesquisa  
+
+### E3. Visitante tentando comentar   
+E3.1. Caso o usuário não estiver logado   
+E3.2. O sistema o retorna para a tela de login
