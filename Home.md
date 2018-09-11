@@ -8,6 +8,7 @@
 
 ### Especificação de Casos de Uso  
  - [CdU001 - Especificação Do Caso De Uso](./CdU001–EspecificacaoDoCasoDeUso)
+ - [CdU002 - Especificação Do Caso De Uso]
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
