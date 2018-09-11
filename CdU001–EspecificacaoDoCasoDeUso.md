@@ -15,12 +15,12 @@ Data|Versão|Descrição|Autor
  - *Secundário*: Não possui ator secundário.
 
 ## Fluxo Principal de Eventos:
-P1. O ator entra no site e faz o login. 
-P2. O sistema verifica se o login é valido.
-P3. O ator pesquisa alguma publicação.  
-P4. O sistema verifica se a publicação é existente e mostra uma tela com a publicação e os comentários.
-P5. O ator faz um comentário.
-P6. O sistema envia automaticamente um e-mail para o dono da publicação.
+P1. O ator entra no site e faz o login.<br> 
+P2. O sistema verifica se o login é valido.<br>
+P3. O ator pesquisa alguma publicação. <br> 
+P4. O sistema verifica se a publicação é existente e mostra uma tela com a publicação e os comentários.<br>
+P5. O ator faz um comentário.<br>
+P6. O sistema envia automaticamente um e-mail para o dono da publicação.<br>
 
 ## Fluxos Alternativos:  
 
