@@ -24,15 +24,18 @@ P10. O sistema retorna uma mensagem<br>
 P11. O caso de uso se encerra.<br>
 
 ## Fluxos Alternativos:  
-### A1. Não encontra usuario cadastrado
-
+### A1. Cancelar Postagem
+A1.1 A qualquer momento entre P5 e P8 o usuário pode cancelar a postagem de vídeo.<br>
+A1.2 O sistema solicita confirmação do cancelamento.<br> 
+A1.3 O usuário confirma.<br>
+A1.4 O caso de uso encerra.<br>  
 
 ## Fluxos de Exceção:  
 
 <a name="e1"/>
 
 ### E1. Usuário inexistente.   
-E1.1. Caso o login não exista.   
+E1.1. Caso o login não exista em P2.   
 E1.2. O sistema o retorna para a tela de login. 
 
 ### E2. Publicação inexistente.   
