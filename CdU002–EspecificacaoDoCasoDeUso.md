@@ -3,7 +3,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-![diagrama de casos de uso](https://image.ibb.co/gocnfU/Captura02.png)
+![diagrama de casos de uso](https://image.ibb.co/gocnfU/Captura02.png)<br>
 **Nome**: Postar Video<br>
 **Resumo**: esse caso de uso permite que o usuário poste um vídeo 
 **Tipo**: Concreto.  
