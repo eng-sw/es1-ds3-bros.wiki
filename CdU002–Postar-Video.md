@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
 P1. O ator entra no site e faz o login.<br> 
 P2. O sistema verifica se o login é valido.(E1)<br>
 P3. O ator entra na aba postar midia.<br> 
-P4. O sistema apresenta a tela para postar midias.<br>
+P4. O sistema apresenta a tela para postar midias.[(CdU004)](./CdU004–Postar-Midia)<br>
 P5. O ator escolhe a opção postar vídeo.(A1)<br>
 P6. O sistema pede para que o usuário coloque o arquivo de vídeo.<br>
 P8. O ator insere um arquivo de vídeo.(A2)<br>
