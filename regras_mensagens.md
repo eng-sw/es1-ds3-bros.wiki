@@ -27,4 +27,6 @@ A descrição da regra ...
 ### MSG004:  
 "Comentário excluido com sucesso"
 ### MSG005:  
-"Usuario Banido com sucesso"
+"Usuário Banido com sucesso"
+### MSG006:  
+"mídia postada com sucesso"
