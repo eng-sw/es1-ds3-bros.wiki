@@ -24,5 +24,7 @@ A descrição da regra ...
 "voce realmente deseja cancelar postagem?"
 ### MSG003:  
 "Comentário postado com sucesso"
-### MSG003:  
+### MSG004:  
 "Comentário excluido com sucesso"
+### MSG005:  
+"Usuario Banido com sucesso"
