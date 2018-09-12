@@ -13,13 +13,13 @@ Data|Versão|Descrição|Autor
 
 ## Fluxo Principal de Eventos:
 P1. O ator entra no site e faz o login.<br> 
-P2. O sistema verifica se o login é valido.(E1)<br>
+P2. O sistema verifica se o login é valido.(E1)[(RNG004)](./regras_mensagens)<br>
 P3. O ator entra na aba postar midia<br> 
 P4. O sistema apresenta a tela para postar midias<br>
 P5. O ator escolhe a mídia desejada(A1)<br>
 P6. O sistema pede para que o usuário coloque o conteudo<br>
 P8. O ator insere um conteúdo(A2)<br>
-P9. O sistema verifica se o conteúdo é valido.(E2)<br>
+P9. O sistema verifica se o conteúdo é valido.(E2)[(RNG005)](./regras_mensagens)<br>
 P10. O sistema retorna uma mensagem[(MSG006)](./regras_mensagens)<br>
 P11. O caso de uso se encerra.<br>
 
