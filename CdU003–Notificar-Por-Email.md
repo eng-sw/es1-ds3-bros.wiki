@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 **Resumo**: 
 **Tipo**: Abstrato.  
 **Atores**:  
- - *Primário*: usuário e administrador.  
+ - *Primário*:   
  - *Secundário*: Não possui ator secundário.
 
 ## Fluxo Principal de Eventos:
