@@ -9,9 +9,9 @@
 ### Especificação de Casos de Uso  
  - [CdU001 - Visualizar Postagens](./CdU001–Visualizar-Postagens)
  - [CdU002 - Postar Video](./CdU002–Postar-Video)
- - [CdU003 - Notificar Por Email](./CdU003–)
- - [CdU004 - Postar Midia](./CdU004–)
- - [CdU005 - Banir Usuario](./CdU005–)
+ - [CdU003 - Notificar Por Email](./CdU003–Notificar-Por-Email)
+ - [CdU004 - Postar Midia](./CdU004–Postar-Midia)
+ - [CdU005 - Banir Usuario](./CdU005–Postar-Midia)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
