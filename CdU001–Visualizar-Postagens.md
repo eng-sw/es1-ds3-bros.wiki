@@ -1,4 +1,4 @@
-# CdU001 - Especificação do Caso de Uso
+# CdU001 - Visualizar Postagens
 
 
 ### Histórico da Revisão
@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-![diagrama de casos de uso](https://image.ibb.co/ie3tLU/Captura03.png)<br>
+![diagrama de casos de uso](https://image.ibb.co/cnHsEp/Captura03.png)<br>
 **Nome**: Comentar Postagem.<br>
 **Resumo**: esse caso de uso permite que o usuário comente uma postagem que ele esteja visualizando, apos comentar uma notificação por e-mail sera mandado ao dono da postagem.  
 **Tipo**: Concreto.  
