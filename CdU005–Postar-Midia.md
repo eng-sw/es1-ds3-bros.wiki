@@ -3,7 +3,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-![diagrama de casos de uso](https://image.ibb.co/gocnfU/Captura02.png)<br>
+![diagrama de casos de uso](https://image.ibb.co/bAwQjp/Captura04.png)<br>
 **Nome**: Banir Usuario<br>
 **Resumo**: esse caso de uso bani um usuário caso o adm veja algo improprio
 **Tipo**: Concreto.  
