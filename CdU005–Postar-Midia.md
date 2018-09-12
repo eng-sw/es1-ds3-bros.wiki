@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 
 ![diagrama de casos de uso](https://image.ibb.co/bAwQjp/Captura04.png)<br>
 **Nome**: Banir Usuario<br>
-**Resumo**: Esse caso de uso bani um usuário caso o adm veja algo improprio
+**Resumo**: Esse caso de uso bani um usuário caso o administrador veja algo improprio
 **Tipo**: Concreto.  
 **Atores**:  
  - *Primário*: Administrador 
