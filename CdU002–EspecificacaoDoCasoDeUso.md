@@ -34,14 +34,12 @@ A1.4 O caso de uso encerra.<br>
 
 <a name="e1"/>
 
-### E1. Usuário inexistente.   
-E1.1. Caso o login não exista em P2.   
-E1.2. O sistema o retorna para a tela de login. 
+### E1. Usuário inexistente. <br>  
+E1.1. Caso o login não exista em P2.<br>
+E1.2. O sistema o retorna para a tela de login.<br> 
 
-### E2. Publicação inexistente.   
-E2.1. Caso a publicação não exista.   
-E2.2. O sistema o retorna para a tela de pesquisa.  
+### E2. Publicação Impropria.<br>   
+E2.1. Em P9 o sistema identifica que o aquivo é impropria.  
+E2.2. O sistema bani o usuário.<br>
+E2.3 O caso de uso se encerra. <br> 
 
-### E3. Visitante tentando comentar.   
-E3.1. Caso o usuário não estiver logado.   
-E3.2. O sistema o retorna para a tela de login.
