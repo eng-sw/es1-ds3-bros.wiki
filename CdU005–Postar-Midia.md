@@ -4,16 +4,16 @@ Data|Versão|Descrição|Autor
 |1.0||
 
 ![diagrama de casos de uso](https://image.ibb.co/gocnfU/Captura02.png)<br>
-**Nome**: Postar Video<br>
-**Resumo**: esse caso de uso permite que o usuário poste um vídeo 
+**Nome**: Banir Usuario<br>
+**Resumo**: esse caso de uso bani um usuário caso o adm veja algo improprio
 **Tipo**: Concreto.  
 **Atores**:  
- - *Primário*: Usuário 
- - *Secundário*: Administrador 
+ - *Primário*: Administrador 
+ - *Secundário*: Não possui
 
 ## Fluxo Principal de Eventos:
-P1. O ator entra no site e faz o login.<br> 
-P2. O sistema verifica se o login é valido.<br>
+P1. O Adm encontra algo improprio<br> 
+P2. O <br>
 P3. O ator entra na aba postar midia<br> 
 P4. O sistema apresenta a tela para postar midias<br>
 P5. O ator escolhe a opção postar vídeo<br>
