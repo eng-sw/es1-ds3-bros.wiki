@@ -19,6 +19,6 @@ A descrição da regra ...
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 ### MSG001:  
-Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
+"vídeo postado com sucesso" 
 ### MSG002:  
-Mensagem a ser apresentada...
+"voce realmente deseja cancelar postagem?"
