@@ -8,7 +8,7 @@
 
 ### Especificação de Casos de Uso  
  - [CdU001 - Visualizar Postagens](./CdU001–Visualizar-Postagens)
- - [CdU002 - Postar Video](./CdU002–EspecificacaoDoCasoDeUso)
+ - [CdU002 - Postar Video](./CdU002–Postar-Video)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
