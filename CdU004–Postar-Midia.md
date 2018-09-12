@@ -20,13 +20,13 @@ P5. O ator escolhe a mídia desejada(A1)<br>
 P6. O sistema pede para que o usuário coloque o conteudo<br>
 P8. O ator insere um conteúdo(A2)<br>
 P9. O sistema verifica se o conteúdo é valido.(E2)<br>
-P10. O sistema retorna uma mensagem<br>
+P10. O sistema retorna uma mensagem[(MSG006)](./regras_mensagens)<br>
 P11. O caso de uso se encerra.<br>
 
 ## Fluxos Alternativos:  
 ### A1. Cancelar Postagem
 A1.1 A qualquer momento entre P5 e P8 o usuário pode cancelar a postagem de mídia.<br>
-A1.2 O sistema solicita confirmação do cancelamento.<br> 
+A1.2 O sistema solicita confirmação do cancelamento.[(MSG002)](./regras_mensagens)<br> 
 A1.3 O usuário confirma.<br>
 A1.4 O caso de uso encerra.<br>  
 
@@ -40,6 +40,6 @@ E1.2. O sistema o retorna para a tela de login.<br>
 
 ### E2. Publicação Impropria.<br>   
 E2.1. Em P9 o sistema identifica que a mídia é impropria.  
-E2.2. O sistema bani o usuário.<br>
+E2.2. O sistema bani o usuário.[(MSG005)](./regras_mensagens)<br>
 E2.3 O caso de uso se encerra. <br> 
 
