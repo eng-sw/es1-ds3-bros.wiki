@@ -27,6 +27,6 @@ P4. O caso de uso encerra.<br>
 ## Fluxos de Exceção:  
 
 ### E1. Usuário inexistente.   
-E1.1. Caso o usuário não exista.<br>   
+E1.1. Caso o usuário não exista.  
 E1.2. O caso de uso encerra.<br> 
 
