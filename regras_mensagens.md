@@ -16,6 +16,10 @@ Se o usuário não possuir conta, então o usuário é levado para o E2.
 Se o arquivo não for valido ele executa o E2.
 ### RNG004 
 Se o arquivo não for valido ele executa o E1.
+### RNG005
+Se o conteúdo não for ofensivo, então o sistema passa para a próxima etapa 
+.
+
 ***
 
 ## 2. Mensagens do Sistema  
