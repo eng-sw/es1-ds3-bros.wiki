@@ -7,37 +7,46 @@ Data|Versão|Descrição|Autor
 |1.0||
 
 ![diagrama de casos de uso](https://image.ibb.co/cnHsEp/Captura03.png)<br>
-**Nome**: Comentar Postagem.<br>
-**Resumo**: esse caso de uso permite que o usuário comente uma postagem que ele esteja visualizando, apos comentar uma notificação por e-mail sera mandado ao dono da postagem.  
+**Nome**: Visualizar Postagens.<br>
+**Resumo**: Esse caso de uso permite que o ator visualize e comente uma postagem, apos visualizar ou comentar uma notificação por e-mail sera mandado ao dono da postagem.  
 **Tipo**: Concreto.  
 **Atores**:  
- - *Primário*: usuário e administrador.  
- - *Secundário*: Não possui ator secundário.
+ - *Primário*: Visitante.  
+ - *Secundário*: Usuario,Administrador.
 
 ## Fluxo Principal de Eventos:
-P1. O ator entra no site e faz o login.<br> 
-P2. O sistema verifica se o login é valido.<br>
-P3. O ator pesquisa alguma publicação. <br> 
-P4. O sistema verifica se a publicação é existente e mostra uma tela com a publicação e os comentários.<br>
-P5. O ator faz um comentário.<br>
-P6. O sistema envia automaticamente um e-mail para o dono da publicação.<br>
+P1. O ator entra no site e pesquisa um conteúdo.<br> 
+P2. O sistema verifica se a publicação é existente e mostra uma tela com a publicação e os comentários.(E1)<br>
+P3. O ator pode fazer comentarios.(A1)(A2)(E2)<br>
+P4. O caso de uso se encerra.<br>
+
 
 ## Fluxos Alternativos:  
 
- Não possui fluxo alternativo.
+A1. Comentar Postagem<br>
+A1.1 O ator comenta a postagem.<br>
+A1.2 O sistema verifica se a postagem é valida.<br>
+A1.3 O sistema retorna uma mensagem.<br>
+A1.4 O sistema envia um email para o dono da postagem.<br>
+A1.5 O ator volta para P3.<br>
+
+A2. Excluir Comentario<br>
+A2.1 O ator exclui o comentário feito.<br>
+A2.2 O sistema solicita confirmação da excluxão.<br>
+A2.3 O ator confirma.<br>
+A2.4 O sistema apaga o comentário.<br>
+A2.5 O ator volta para P3.<br>
 
 ## Fluxos de Exceção:  
 
 <a name="e1"/>
 
-### E1. Usuário inexistente.   
-E1.1. Caso o login não exista.   
-E1.2. O sistema o retorna para a tela de login. 
+### E1. Conteúdo inexistente.   
+E1.1. Caso o Conteúdo não exista.   
+E1.2. O sistema o retorna para P1. 
 
-### E2. Publicação inexistente.   
-E2.1. Caso a publicação não exista.   
-E2.2. O sistema o retorna para a tela de pesquisa.  
+### E2. Comentário Inapropriado.   
+E2.1. Caso o comentário seja inapropriado.   
+E2.2. O sistema cancela o comentario.  
+E2.3. O ator volta para P3. 
 
-### E3. Visitante tentando comentar.   
-E3.1. Caso o usuário não estiver logado.   
-E3.2. O sistema o retorna para a tela de login.
