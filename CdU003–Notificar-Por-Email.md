@@ -11,16 +11,14 @@ Data|Versão|Descrição|Autor
 **Resumo**: 
 **Tipo**: Abstrato.  
 **Atores**:  
- - *Primário*:   
+ - *Primário*:Sistema
  - *Secundário*: Não possui ator secundário.
 
 ## Fluxo Principal de Eventos:
-P1. O ator entra no site e faz o login.<br> 
-P2. O sistema verifica se o login é valido.<br>
-P3. O ator pesquisa alguma publicação. <br> 
-P4. O sistema verifica se a publicação é existente e mostra uma tela com a publicação e os comentários.<br>
-P5. O ator faz um comentário.<br>
-P6. O sistema envia automaticamente um e-mail para o dono da publicação.<br>
+P1. O sistema recebe uma notificação.<br> 
+P2. O sistema verifica o usuário que deve notificar.(E1)<br>
+P3. O sistema envia um email para o usuário. <br> 
+P4. O caso de uso encerra.<br>
 
 ## Fluxos Alternativos:  
 
@@ -28,16 +26,7 @@ P6. O sistema envia automaticamente um e-mail para o dono da publicação.<br>
 
 ## Fluxos de Exceção:  
 
-<a name="e1"/>
-
 ### E1. Usuário inexistente.   
-E1.1. Caso o login não exista.   
-E1.2. O sistema o retorna para a tela de login. 
+E1.1. Caso o usuário não exista.<br>   
+E1.2. O caso de uso encerra.<br> 
 
-### E2. Publicação inexistente.   
-E2.1. Caso a publicação não exista.   
-E2.2. O sistema o retorna para a tela de pesquisa.  
-
-### E3. Visitante tentando comentar.   
-E3.1. Caso o usuário não estiver logado.   
-E3.2. O sistema o retorna para a tela de login.
