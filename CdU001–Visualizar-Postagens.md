@@ -25,7 +25,7 @@ P4. O caso de uso se encerra.<br>
 
 A1. Comentar Postagem<br>
 A1.1 O ator comenta a postagem.<br>
-A1.2 O sistema verifica se o comentário é valido.<br>
+A1.2 O sistema verifica se o comentário é valido.[(RNG001)](./regras_mensagens)<br>
 A1.3 O sistema retorna uma mensagem.[(MSG03)](./regras_mensagens)<br>
 A1.4 O sistema envia um email para o dono da postagem.<br>
 A1.5 O ator volta para P3.<br>
