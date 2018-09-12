@@ -34,7 +34,7 @@ A2. Excluir Comentario<br>
 A2.1 O ator exclui o comentário feito.<br>
 A2.2 O sistema solicita confirmação da excluxão.<br>
 A2.3 O ator confirma.<br>
-A2.4 O sistema apaga o comentário.<br>
+A2.4 O sistema apaga o comentário e um mensagem é retornada.<br>
 A2.5 O ator volta para P3.<br>
 
 ## Fluxos de Exceção:  
