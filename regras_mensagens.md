@@ -22,3 +22,7 @@ A descrição da regra ...
 "vídeo postado com sucesso" 
 ### MSG002:  
 "voce realmente deseja cancelar postagem?"
+### MSG003:  
+"Comentário postado com sucesso"
+### MSG003:  
+"Comentário excluido com sucesso"
