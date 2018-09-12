@@ -20,7 +20,7 @@ P5. O ator escolhe a opção postar vídeo.(A1)<br>
 P6. O sistema pede para que o usuário coloque o arquivo de vídeo.<br>
 P8. O ator insere um arquivo de vídeo.(A2)<br>
 P9. O sistema verifica se o arquivo é valido.(E2)<br>
-P10. O sistema retorna uma mensagem.<br>
+P10. O sistema retorna uma mensagem.(MSG01)<br>
 P11. O caso de uso se encerra.<br>
 
 ## Fluxos Alternativos:  
