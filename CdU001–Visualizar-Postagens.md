@@ -43,10 +43,12 @@ A2.5 O ator volta para P3.<br>
 
 ### E1. Conteúdo inexistente.   
 E1.1. Caso o Conteúdo não exista.   
-E1.2. O sistema o retorna para P1. 
+E1.2. O sistema o retorna uma mensagem.[(MSG07)](./regras_mensagens)
+E1.3. O sistema o retorna para P1.  
 
 ### E2. Comentário Inapropriado.   
 E2.1. Caso o comentário seja inapropriado.   
 E2.2. O sistema cancela o comentario.  
-E2.3. O ator volta para P3. 
+E2.3. O sistema o retorna uma mensagem.[(MSG08)](./regras_mensagens). 
+E2.4. O ator volta para P3. 
 
