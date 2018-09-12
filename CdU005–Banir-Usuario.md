@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
  - *Secundário*: Não possui
 
 ## Fluxo Principal de Eventos:
-P1. O administrador é notificado que há conteúdo improprio por um usuário<br> 
+P1. O administrador é notificado que há conteúdo improprio por um usuário[(RNG006)](./regras_mensagens)<br> 
 P2. O administrador verifica o conteudo(A1)<br>
 P3. O administrador bane o usuário <br> 
 P4. O sistema apresenta um mensagem [(MSG05)](./regras_mensagens)<br>
