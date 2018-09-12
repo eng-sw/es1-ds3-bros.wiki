@@ -18,6 +18,8 @@ Se o arquivo não for valido ele executa o E2.
 Se o arquivo não for valido ele executa o E1.
 ### RNG005
 Se o conteúdo não for ofensivo, então o sistema passa para a próxima etapa 
+### RNG006
+Qualquer tipo de conteúdo obsceno ou improprio devera banir o usuário
 .
 
 ***
