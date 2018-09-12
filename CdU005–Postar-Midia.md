@@ -12,9 +12,9 @@ Data|Versão|Descrição|Autor
  - *Secundário*: Não possui
 
 ## Fluxo Principal de Eventos:
-P1. O Adm encontra algo improprio<br> 
-P2. O <br>
-P3. O ator entra na aba postar midia<br> 
+P1. O Adm é notificado que há conteúdo improprio por um usuário<br> 
+P2. O Adm verifica o conteudo<br>
+P3. O Adm <br> 
 P4. O sistema apresenta a tela para postar midias<br>
 P5. O ator escolhe a opção postar vídeo<br>
 P6. O sistema pede para que o usuário coloque o arquivo de vídeo<br>
