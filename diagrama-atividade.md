@@ -1,0 +1,4 @@
+# [Modelo Astah](https://github.com/rodrigonoll/req-documentacao/blob/master/docs/modelos/modelo.asta)
+
+![Diagrama de Caso de Uso](https://ibb.co/dAHDTL)
+
